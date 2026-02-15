@@ -85,11 +85,10 @@ export default function Contact() {
             Send (opens email)
           </button>
 
-          <p className="p" style={{ marginTop: 10, fontSize: 13, opacity: 0.8 }}>
-            This uses your email app (no backend assumed).
-          </p>
+         
         </form>
       </section>
     </div>
   );
 }
+
