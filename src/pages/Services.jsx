@@ -14,8 +14,8 @@ export default function Services() {
 
       <section className="card col12">
         <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
-          <button style={{border: "1px solid white",borderRadius: "8px" }} onClick={() => setOpen("engineering")}>Engineering Services</button>
-          <button style={{border: "1px solid white",borderRadius: "8px" }} onClick={() => setOpen("pm")}>Project Management</button>
+          <button style={{border: "1px solid blue",borderRadius: "10px" }} onClick={() => setOpen("engineering")}>Engineering Services</button>
+          <button style={{border: "1px solid blue",borderRadius: "10px" }} onClick={() => setOpen("pm")}>Project Management</button>
         </div>
 
         <div style={{ marginTop: 12 }}>
@@ -38,4 +38,5 @@ export default function Services() {
     </div>
   );
 }
+
 
